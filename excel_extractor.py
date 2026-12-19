@@ -119,7 +119,7 @@ def extract_and_update_all():
         wb_lift = openpyxl.load_workbook(f_lift, data_only=True)
         ws_lift = wb_lift['Summary']
 
-        num_months_lift = 6
+        num_months_lift = 8
         try:
             for c in range(25, 34):
                 if ws_lift.cell(1, c).value and 'month' in str(ws_lift.cell(1, c).value).lower():
@@ -128,7 +128,7 @@ def extract_and_update_all():
                         num_months_lift = int(v)
                         break
         except Exception:
-            num_months_lift = 6
+            num_months_lift = 8
 
         tower_monthly_rates = {
             "A1": 3850, "A2": 3850, "A3": 3850, "A4": 4385, "A5": 4385, "A6": 4385, "A7": 4385,
@@ -222,7 +222,8 @@ def extract_and_update_all():
                         amt_due = mo * rate
 
                         status_label = f"Overdue ({mo} Mo)"
-                        if mo >= 7: status_label = "All 7 Months (Final Notice)"
+                        if mo >= 8: status_label = "All 8 Months (Final Notice)"
+                        elif mo == 7: status_label = "7 Months (Final Notice)"
                         elif mo == 6: status_label = "6 Months (Final Notice)"
                         elif mo == 5: status_label = "5 Months (Final Notice)"
                         elif mo == 4: status_label = "4 Months (Final Notice)"
@@ -248,8 +249,8 @@ def extract_and_update_all():
         unique_defaulters = list(unique_defaulters_dict.values())
         unique_defaulters.sort(key=lambda x: (-x["months_pending"], x["block"], x["flat"]))
 
-        vendor_exp = 3760900.0
-        unspent_bal = 4786965.0
+        vendor_exp = 7227040.0
+        unspent_bal = 3952423.0
         tot_coll_exact = parse_num(ws_lift.cell(16, 15).value) or sum(b["collected"] for b in blocks_exact)
         tot_target_exact = parse_num(ws_lift.cell(16, 17).value) or sum(b["target"] for b in blocks_exact)
         

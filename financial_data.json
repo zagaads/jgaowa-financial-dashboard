@@ -1,399 +1,391 @@
 {
-  "last_updated": "2026-11-24 20:24:11",
-  "version": 1795532051,
+  "last_updated": "2026-12-19 16:30:21",
+  "version": 1797678021,
   "society": {
     "name": "Janapriya Greenwood Apartment Owners Welfare Association",
     "short_name": "JGAOWA",
     "address": "Janapriya Greenwood, Bangalore - 560057",
-    "financial_year": "FY 2024-2026 (31-Month Comprehensive)"
+    "financial_year": "FY 2024-2026 (32-Month Comprehensive)"
   },
   "summary": {
     "total_flats": 356,
     "total_blocks": 13,
-    "total_months": 31,
-    "current_liquid_funds": 5579043.5600000005,
-    "closing_cash_bank": 5579043.5600000005,
-    "total_receipts_23m": 84741394.46,
-    "total_receipts_fy": 84741394.46,
-    "total_payments_23m": 85784209.52,
-    "total_payments_fy": 85784209.52,
-    "avg_monthly_receipts": 2733593.37,
-    "avg_monthly_payments": 2767232.57,
+    "total_months": 32,
+    "current_liquid_funds": 3565545.87,
+    "closing_cash_bank": 3565545.87,
+    "total_receipts_23m": 89457685.64,
+    "total_receipts_fy": 89457685.64,
+    "total_payments_23m": 88557785.1,
+    "total_payments_fy": 88557785.1,
+    "avg_monthly_receipts": 2795552.68,
+    "avg_monthly_payments": 2767430.78,
     "active_capex_projects": [
       "Lift Modernization",
       "10-Block Painting"
     ],
-    "latest_active_month": "Oct'26"
+    "latest_active_month": "Nov'26"
   },
   "lift_project": {
     "total_flats": 356,
-    "total_demand_emis": 2492,
-    "total_paid_emis": 2344,
-    "total_pending_emis": 148,
-    "overall_emi_pct": 94.06,
-    "overall_pending_pct": 5.94,
-    "total_target_amount": 10298260.0,
-    "total_collected": 8547865.0,
-    "vendor_expenses": 3760900.0,
-    "unspent_balance": 4786965.0,
-    "overall_amount_pct": 83.0,
+    "total_demand_emis": 2848,
+    "total_paid_emis": 2642,
+    "total_pending_emis": 206,
+    "overall_emi_pct": 92.77,
+    "overall_pending_pct": 7.23,
+    "total_target_amount": 11769440.0,
+    "total_collected": 11179463.0,
+    "vendor_expenses": 7227040.0,
+    "unspent_balance": 3952423.0,
+    "overall_amount_pct": 95.0,
     "blocks": [
       {
         "block": "A1",
         "flats_count": 28,
-        "total_emis": 196,
-        "paid_emis": 189,
-        "pending_emis": 7,
-        "pct_paid": 96.43,
-        "pct_unpaid": 3.57,
-        "collected": 755614.0,
-        "monthly_target": 107800.0,
-        "target": 754600.0,
-        "pct_amount": 100.1,
-        "status": "Excellent (95%+)"
-      },
-      {
-        "block": "A2",
-        "flats_count": 32,
         "total_emis": 224,
         "paid_emis": 208,
         "pending_emis": 16,
         "pct_paid": 92.86,
         "pct_unpaid": 7.14,
-        "collected": 817727.0,
-        "monthly_target": 123200.0,
+        "collected": 832614.0,
+        "monthly_target": 107800.0,
         "target": 862400.0,
-        "pct_amount": 94.8,
+        "pct_amount": 96.5,
+        "status": "Healthy (90%+)"
+      },
+      {
+        "block": "A2",
+        "flats_count": 32,
+        "total_emis": 256,
+        "paid_emis": 237,
+        "pending_emis": 19,
+        "pct_paid": 92.58,
+        "pct_unpaid": 7.42,
+        "collected": 914227.0,
+        "monthly_target": 123200.0,
+        "target": 985600.0,
+        "pct_amount": 92.8,
         "status": "Healthy (90%+)"
       },
       {
         "block": "A3",
         "flats_count": 32,
-        "total_emis": 224,
-        "paid_emis": 201,
-        "pending_emis": 23,
-        "pct_paid": 89.73,
-        "pct_unpaid": 10.27,
-        "collected": 824055.0,
+        "total_emis": 256,
+        "paid_emis": 226,
+        "pending_emis": 30,
+        "pct_paid": 88.28,
+        "pct_unpaid": 11.72,
+        "collected": 923345.0,
         "monthly_target": 123200.0,
-        "target": 862400.0,
-        "pct_amount": 95.6,
+        "target": 985600.0,
+        "pct_amount": 93.7,
         "status": "Moderate (80%+)"
       },
       {
         "block": "A4",
         "flats_count": 24,
-        "total_emis": 168,
-        "paid_emis": 159,
-        "pending_emis": 9,
-        "pct_paid": 94.64,
-        "pct_unpaid": 5.36,
-        "collected": 605883.0,
+        "total_emis": 192,
+        "paid_emis": 185,
+        "pending_emis": 7,
+        "pct_paid": 96.35,
+        "pct_unpaid": 3.65,
+        "collected": 822119.0,
         "monthly_target": 105240.0,
-        "target": 736680.0,
-        "pct_amount": 82.2,
-        "status": "Healthy (90%+)"
+        "target": 841920.0,
+        "pct_amount": 97.6,
+        "status": "Excellent (95%+)"
       },
       {
         "block": "A5",
         "flats_count": 24,
-        "total_emis": 168,
-        "paid_emis": 166,
-        "pending_emis": 2,
-        "pct_paid": 98.81,
-        "pct_unpaid": 1.19,
-        "collected": 814438.0,
+        "total_emis": 192,
+        "paid_emis": 186,
+        "pending_emis": 6,
+        "pct_paid": 96.88,
+        "pct_unpaid": 3.12,
+        "collected": 863251.0,
         "monthly_target": 105240.0,
-        "target": 736680.0,
-        "pct_amount": 110.6,
+        "target": 841920.0,
+        "pct_amount": 102.5,
         "status": "Excellent (95%+)"
       },
       {
         "block": "A6",
         "flats_count": 24,
-        "total_emis": 168,
-        "paid_emis": 152,
-        "pending_emis": 16,
-        "pct_paid": 90.48,
-        "pct_unpaid": 9.52,
-        "collected": 686779.0,
+        "total_emis": 192,
+        "paid_emis": 179,
+        "pending_emis": 13,
+        "pct_paid": 93.23,
+        "pct_unpaid": 6.77,
+        "collected": 784999.0,
         "monthly_target": 105240.0,
-        "target": 736680.0,
+        "target": 841920.0,
         "pct_amount": 93.2,
         "status": "Healthy (90%+)"
       },
       {
         "block": "A7",
         "flats_count": 20,
-        "total_emis": 140,
-        "paid_emis": 127,
-        "pending_emis": 13,
-        "pct_paid": 90.71,
-        "pct_unpaid": 9.29,
-        "collected": 572680.0,
+        "total_emis": 160,
+        "paid_emis": 152,
+        "pending_emis": 8,
+        "pct_paid": 95.0,
+        "pct_unpaid": 5.0,
+        "collected": 665880.0,
         "monthly_target": 87700.0,
-        "target": 613900.0,
-        "pct_amount": 93.3,
-        "status": "Healthy (90%+)"
+        "target": 701600.0,
+        "pct_amount": 94.9,
+        "status": "Excellent (95%+)"
       },
       {
         "block": "B1",
         "flats_count": 44,
-        "total_emis": 308,
-        "paid_emis": 297,
-        "pending_emis": 11,
-        "pct_paid": 96.43,
-        "pct_unpaid": 3.57,
-        "collected": 533899.0,
+        "total_emis": 352,
+        "paid_emis": 333,
+        "pending_emis": 19,
+        "pct_paid": 94.6,
+        "pct_unpaid": 5.4,
+        "collected": 1301336.0,
         "monthly_target": 169400.0,
-        "target": 1185800.0,
-        "pct_amount": 45.0,
-        "status": "Excellent (95%+)"
+        "target": 1355200.0,
+        "pct_amount": 96.0,
+        "status": "Healthy (90%+)"
       },
       {
         "block": "B2",
         "flats_count": 32,
-        "total_emis": 224,
-        "paid_emis": 198,
-        "pending_emis": 26,
-        "pct_paid": 88.39,
-        "pct_unpaid": 11.61,
-        "collected": 445104.0,
+        "total_emis": 256,
+        "paid_emis": 221,
+        "pending_emis": 35,
+        "pct_paid": 86.33,
+        "pct_unpaid": 13.67,
+        "collected": 839944.0,
         "monthly_target": 123200.0,
-        "target": 862400.0,
-        "pct_amount": 51.6,
+        "target": 985600.0,
+        "pct_amount": 85.2,
         "status": "Moderate (80%+)"
       },
       {
         "block": "B3",
         "flats_count": 24,
-        "total_emis": 168,
-        "paid_emis": 163,
-        "pending_emis": 5,
-        "pct_paid": 97.02,
-        "pct_unpaid": 2.98,
-        "collected": 589270.0,
+        "total_emis": 192,
+        "paid_emis": 178,
+        "pending_emis": 14,
+        "pct_paid": 92.71,
+        "pct_unpaid": 7.29,
+        "collected": 783280.0,
         "monthly_target": 105240.0,
-        "target": 736680.0,
-        "pct_amount": 80.0,
-        "status": "Excellent (95%+)"
+        "target": 841920.0,
+        "pct_amount": 93.0,
+        "status": "Healthy (90%+)"
       },
       {
         "block": "B4",
         "flats_count": 24,
-        "total_emis": 168,
-        "paid_emis": 157,
-        "pending_emis": 11,
-        "pct_paid": 93.45,
-        "pct_unpaid": 6.55,
-        "collected": 684229.0,
+        "total_emis": 192,
+        "paid_emis": 174,
+        "pending_emis": 18,
+        "pct_paid": 90.62,
+        "pct_unpaid": 9.38,
+        "collected": 838774.0,
         "monthly_target": 105240.0,
-        "target": 736680.0,
-        "pct_amount": 92.9,
+        "target": 841920.0,
+        "pct_amount": 99.6,
         "status": "Healthy (90%+)"
       },
       {
         "block": "B5",
         "flats_count": 24,
-        "total_emis": 168,
-        "paid_emis": 165,
-        "pending_emis": 3,
-        "pct_paid": 98.21,
-        "pct_unpaid": 1.79,
-        "collected": 618088.0,
+        "total_emis": 192,
+        "paid_emis": 181,
+        "pending_emis": 11,
+        "pct_paid": 94.27,
+        "pct_unpaid": 5.73,
+        "collected": 819970.0,
         "monthly_target": 105240.0,
-        "target": 736680.0,
-        "pct_amount": 83.9,
-        "status": "Excellent (95%+)"
+        "target": 841920.0,
+        "pct_amount": 97.4,
+        "status": "Healthy (90%+)"
       },
       {
         "block": "B6",
         "flats_count": 24,
-        "total_emis": 168,
-        "paid_emis": 162,
-        "pending_emis": 6,
-        "pct_paid": 96.43,
-        "pct_unpaid": 3.57,
-        "collected": 600099.0,
+        "total_emis": 192,
+        "paid_emis": 182,
+        "pending_emis": 10,
+        "pct_paid": 94.79,
+        "pct_unpaid": 5.21,
+        "collected": 789724.0,
         "monthly_target": 105240.0,
-        "target": 736680.0,
-        "pct_amount": 81.5,
-        "status": "Excellent (95%+)"
+        "target": 841920.0,
+        "pct_amount": 93.8,
+        "status": "Healthy (90%+)"
       }
     ],
     "defaulters": [
       {
         "flat": "A1-303",
         "block": "A1",
-        "description": "May to Nov pending",
-        "months_pending": 7,
-        "amount_due": 26950.0,
-        "status": "All 7 Months (Final Notice)"
+        "description": "May to Dec pending",
+        "months_pending": 8,
+        "amount_due": 30800.0,
+        "status": "All 8 Months (Final Notice)"
       },
       {
         "flat": "A2-315",
         "block": "A2",
-        "description": "May to nov pending",
-        "months_pending": 7,
-        "amount_due": 26950.0,
-        "status": "All 7 Months (Final Notice)"
+        "description": "May to Dec pending",
+        "months_pending": 8,
+        "amount_due": 30800.0,
+        "status": "All 8 Months (Final Notice)"
       },
       {
         "flat": "A3-318",
         "block": "A3",
-        "description": "May to Nov pending",
-        "months_pending": 7,
-        "amount_due": 26950.0,
-        "status": "All 7 Months (Final Notice)"
+        "description": "May to Dec pending",
+        "months_pending": 8,
+        "amount_due": 30800.0,
+        "status": "All 8 Months (Final Notice)"
       },
       {
         "flat": "B2-116",
         "block": "B2",
-        "description": "May to Nov Month Pending",
-        "months_pending": 7,
-        "amount_due": 26950.0,
-        "status": "All 7 Months (Final Notice)"
+        "description": "May to Dec Month Pending",
+        "months_pending": 8,
+        "amount_due": 30800.0,
+        "status": "All 8 Months (Final Notice)"
       },
       {
         "flat": "B2-216",
         "block": "B2",
-        "description": "May to Nov Month Pending",
-        "months_pending": 7,
-        "amount_due": 26950.0,
-        "status": "All 7 Months (Final Notice)"
+        "description": "May to Dec Month Pending",
+        "months_pending": 8,
+        "amount_due": 30800.0,
+        "status": "All 8 Months (Final Notice)"
       },
       {
         "flat": "B2-219",
         "block": "B2",
-        "description": "May to Nov Month Pending",
-        "months_pending": 7,
-        "amount_due": 26950.0,
-        "status": "All 7 Months (Final Notice)"
+        "description": "May to Dec Month Pending",
+        "months_pending": 8,
+        "amount_due": 30800.0,
+        "status": "All 8 Months (Final Notice)"
       },
       {
         "flat": "B2-316",
         "block": "B2",
-        "description": "May to Nov Month Pending",
-        "months_pending": 7,
-        "amount_due": 26950.0,
-        "status": "All 7 Months (Final Notice)"
+        "description": "May to Dec Month Pending",
+        "months_pending": 8,
+        "amount_due": 30800.0,
+        "status": "All 8 Months (Final Notice)"
       },
       {
         "flat": "B4-126",
         "block": "B4",
-        "description": "May to Nov pending",
-        "months_pending": 7,
-        "amount_due": 30695.0,
-        "status": "All 7 Months (Final Notice)"
+        "description": "May to Dec pending",
+        "months_pending": 8,
+        "amount_due": 35080.0,
+        "status": "All 8 Months (Final Notice)"
       },
       {
         "flat": "B4-228",
         "block": "B4",
-        "description": "May to Nov pending",
-        "months_pending": 7,
-        "amount_due": 30695.0,
-        "status": "All 7 Months (Final Notice)"
+        "description": "May to Dec pending",
+        "months_pending": 8,
+        "amount_due": 35080.0,
+        "status": "All 8 Months (Final Notice)"
       },
       {
-        "flat": "A3-320",
-        "block": "A3",
-        "description": "May and oct pending",
+        "flat": "A2-414",
+        "block": "A2",
+        "description": "July to Dec pending",
         "months_pending": 6,
         "amount_due": 23100.0,
         "status": "6 Months (Final Notice)"
       },
       {
-        "flat": "A2-414",
-        "block": "A2",
-        "description": "July to Nov Pending",
-        "months_pending": 5,
-        "amount_due": 19250.0,
-        "status": "5 Months (Final Notice)"
+        "flat": "A3-320",
+        "block": "A3",
+        "description": "May and Oct pending",
+        "months_pending": 6,
+        "amount_due": 23100.0,
+        "status": "6 Months (Final Notice)"
       },
       {
         "flat": "A3-417",
         "block": "A3",
-        "description": "July to Nov pending",
-        "months_pending": 5,
-        "amount_due": 19250.0,
-        "status": "5 Months (Final Notice)"
+        "description": "July to Dec Pending",
+        "months_pending": 6,
+        "amount_due": 23100.0,
+        "status": "6 Months (Final Notice)"
       },
       {
         "flat": "A3-421",
         "block": "A3",
-        "description": "July to Nov pending",
-        "months_pending": 5,
-        "amount_due": 19250.0,
-        "status": "5 Months (Final Notice)"
-      },
-      {
-        "flat": "A4-428",
-        "block": "A4",
-        "description": "July to Nov pending",
-        "months_pending": 5,
-        "amount_due": 21925.0,
-        "status": "5 Months (Final Notice)"
-      },
-      {
-        "flat": "A7-346",
-        "block": "A7",
-        "description": "June, Aug,Sep,Oct and Nov pending",
-        "months_pending": 5,
-        "amount_due": 21925.0,
-        "status": "5 Months (Final Notice)"
+        "description": "July to Dec Pending",
+        "months_pending": 6,
+        "amount_due": 23100.0,
+        "status": "6 Months (Final Notice)"
       },
       {
         "flat": "B1-410",
         "block": "B1",
-        "description": "June, Aug, Sep,Oct and nov Pending",
-        "months_pending": 5,
-        "amount_due": 19250.0,
-        "status": "5 Months (Final Notice)"
+        "description": "June, Aug, Sep, Oct, Nov And Dec pending",
+        "months_pending": 6,
+        "amount_due": 23100.0,
+        "status": "6 Months (Final Notice)"
       },
       {
         "flat": "B3-422",
         "block": "B3",
-        "description": "July to Nov pending",
+        "description": "July to Dec pending",
+        "months_pending": 6,
+        "amount_due": 26310.0,
+        "status": "6 Months (Final Notice)"
+      },
+      {
+        "flat": "B6-139",
+        "block": "B6",
+        "description": "Aug, Sep, Oct ,Nov and Dec pending",
         "months_pending": 5,
         "amount_due": 21925.0,
         "status": "5 Months (Final Notice)"
       },
       {
-        "flat": "A4-426",
-        "block": "A4",
-        "description": "May, Aug, Oct and Nov pending",
-        "months_pending": 4,
-        "amount_due": 17540.0,
-        "status": "4 Months (Final Notice)"
-      },
-      {
-        "flat": "A6-440",
-        "block": "A6",
-        "description": "May, June, Aug and Oct pending",
-        "months_pending": 4,
-        "amount_due": 17540.0,
-        "status": "4 Months (Final Notice)"
-      },
-      {
-        "flat": "B1-205",
+        "flat": "B1-106",
         "block": "B1",
-        "description": "Aug ,sep, oct and Nov pending",
+        "description": "Sep, Oct, Nov and Dec pending",
         "months_pending": 4,
         "amount_due": 15400.0,
         "status": "4 Months (Final Notice)"
       },
       {
-        "flat": "B6-139",
-        "block": "B6",
-        "description": "Aug, Sep, Oct and Nov pending",
-        "months_pending": 4,
-        "amount_due": 17540.0,
-        "status": "4 Months (Final Notice)"
+        "flat": "A1-404",
+        "block": "A1",
+        "description": "Oct, Nov and Dec pending",
+        "months_pending": 3,
+        "amount_due": 11550.0,
+        "status": "3 Months (Urgent Notice)"
+      },
+      {
+        "flat": "A4-329",
+        "block": "A4",
+        "description": "Oct, Nov and Dec pending",
+        "months_pending": 3,
+        "amount_due": 13155.0,
+        "status": "3 Months (Urgent Notice)"
+      },
+      {
+        "flat": "A6-240",
+        "block": "A6",
+        "description": "Oct. Nov and Dec Pending",
+        "months_pending": 3,
+        "amount_due": 13155.0,
+        "status": "3 Months (Urgent Notice)"
       },
       {
         "flat": "A6-338",
         "block": "A6",
-        "description": "May, June and August Pending",
+        "description": "May, June and Aug Pending",
         "months_pending": 3,
         "amount_due": 13155.0,
         "status": "3 Months (Urgent Notice)"
@@ -401,151 +393,255 @@
       {
         "flat": "A6-437",
         "block": "A6",
-        "description": "Sep, oct and nov pending",
+        "description": "Oct. Nov and Dec Pending",
         "months_pending": 3,
         "amount_due": 13155.0,
         "status": "3 Months (Urgent Notice)"
-      },
-      {
-        "flat": "A7-146",
-        "block": "A7",
-        "description": "Aug ,sep, oct pending",
-        "months_pending": 3,
-        "amount_due": 13155.0,
-        "status": "3 Months (Urgent Notice)"
-      },
-      {
-        "flat": "B1-106",
-        "block": "B1",
-        "description": "Sep, oct and Nov pending",
-        "months_pending": 3,
-        "amount_due": 11550.0,
-        "status": "3 Months (Urgent Notice)"
-      },
-      {
-        "flat": "A1-404",
-        "block": "A1",
-        "description": "oct and nov pending",
-        "months_pending": 2,
-        "amount_due": 7700.0,
-        "status": "2 Months (Reminder)"
-      },
-      {
-        "flat": "A3-420",
-        "block": "A3",
-        "description": "Oct and nov pending",
-        "months_pending": 2,
-        "amount_due": 7700.0,
-        "status": "2 Months (Reminder)"
-      },
-      {
-        "flat": "A4-329",
-        "block": "A4",
-        "description": "Oct and nov pending",
-        "months_pending": 2,
-        "amount_due": 8770.0,
-        "status": "2 Months (Reminder)"
-      },
-      {
-        "flat": "A6-137",
-        "block": "A6",
-        "description": "Oct and Nov pending",
-        "months_pending": 2,
-        "amount_due": 8770.0,
-        "status": "2 Months (Reminder)"
-      },
-      {
-        "flat": "A6-240",
-        "block": "A6",
-        "description": "Oct and Nov pending",
-        "months_pending": 2,
-        "amount_due": 8770.0,
-        "status": "2 Months (Reminder)"
       },
       {
         "flat": "A7-345",
         "block": "A7",
-        "description": "Oct and Nov pending",
-        "months_pending": 2,
-        "amount_due": 8770.0,
-        "status": "2 Months (Reminder)"
-      },
-      {
-        "flat": "B3-421",
-        "block": "B3",
-        "description": "Oct and Nov Pending",
-        "months_pending": 2,
-        "amount_due": 8770.0,
-        "status": "2 Months (Reminder)"
+        "description": "Oct, Nov and Dec Pending",
+        "months_pending": 3,
+        "amount_due": 13155.0,
+        "status": "3 Months (Urgent Notice)"
       },
       {
         "flat": "B5-132",
         "block": "B5",
-        "description": "Oct and Nov Pending",
-        "months_pending": 2,
-        "amount_due": 8770.0,
-        "status": "2 Months (Reminder)"
-      },
-      {
-        "flat": "B5-332",
-        "block": "B5",
-        "description": "Oct and Nov Pending",
-        "months_pending": 2,
-        "amount_due": 8770.0,
-        "status": "2 Months (Reminder)"
+        "description": "Oct, Nov, and Dec pending",
+        "months_pending": 3,
+        "amount_due": 13155.0,
+        "status": "3 Months (Urgent Notice)"
       },
       {
         "flat": "A1-407",
         "block": "A1",
-        "description": "Nov Pending",
-        "months_pending": 1,
-        "amount_due": 3850.0,
-        "status": "1 Month (Pending)"
-      },
-      {
-        "flat": "A2-112",
-        "block": "A2",
-        "description": "Nov pending",
-        "months_pending": 1,
-        "amount_due": 3850.0,
-        "status": "1 Month (Pending)"
-      },
-      {
-        "flat": "A3-321",
-        "block": "A3",
-        "description": "Nov pending",
-        "months_pending": 1,
-        "amount_due": 3850.0,
-        "status": "1 Month (Pending)"
-      },
-      {
-        "flat": "A4-427",
-        "block": "A4",
-        "description": "Nov pending",
-        "months_pending": 1,
-        "amount_due": 4385.0,
-        "status": "1 Month (Pending)"
+        "description": "Nov and Dec Pending",
+        "months_pending": 2,
+        "amount_due": 7700.0,
+        "status": "2 Months (Reminder)"
       },
       {
         "flat": "A5-430",
         "block": "A5",
-        "description": "oct pending",
+        "description": "Oct and Dec Pending",
+        "months_pending": 2,
+        "amount_due": 8770.0,
+        "status": "2 Months (Reminder)"
+      },
+      {
+        "flat": "B5-136",
+        "block": "B5",
+        "description": "May and Dec pending",
+        "months_pending": 2,
+        "amount_due": 8770.0,
+        "status": "2 Months (Reminder)"
+      },
+      {
+        "flat": "A1-106",
+        "block": "A1",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A1-301",
+        "block": "A1",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A1-406",
+        "block": "A1",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A2-113",
+        "block": "A2",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A2-208",
+        "block": "A2",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A2-309",
+        "block": "A2",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A2-310",
+        "block": "A2",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A2-412",
+        "block": "A2",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A3-120",
+        "block": "A3",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A3-216",
+        "block": "A3",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A3-218",
+        "block": "A3",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A3-322",
+        "block": "A3",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A4-124",
+        "block": "A4",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 4385.0,
         "status": "1 Month (Pending)"
       },
       {
-        "flat": "A6-340",
+        "flat": "A4-129",
+        "block": "A4",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A4-229",
+        "block": "A4",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A4-325",
+        "block": "A4",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A5-132",
+        "block": "A5",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A5-134",
+        "block": "A5",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A5-232",
+        "block": "A5",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A5-332",
+        "block": "A5",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A6-137",
         "block": "A6",
-        "description": "Nov pending",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 4385.0,
         "status": "1 Month (Pending)"
       },
       {
-        "flat": "A7-245",
+        "flat": "A6-140",
+        "block": "A6",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A6-237",
+        "block": "A6",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A6-239",
+        "block": "A6",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A7-142",
         "block": "A7",
-        "description": "Nov pending",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A7-145",
+        "block": "A7",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 4385.0,
         "status": "1 Month (Pending)"
@@ -553,31 +649,159 @@
       {
         "flat": "A7-344",
         "block": "A7",
-        "description": "Nov pending",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 4385.0,
         "status": "1 Month (Pending)"
       },
       {
-        "flat": "B1-408",
+        "flat": "A7-444",
+        "block": "A7",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "A7-446",
+        "block": "A7",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B1-102",
         "block": "B1",
-        "description": "Nov Pending",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 3850.0,
         "status": "1 Month (Pending)"
       },
       {
-        "flat": "B2-415",
+        "flat": "B1-104",
+        "block": "B1",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B1-105",
+        "block": "B1",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B1-110",
+        "block": "B1",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B1-205",
+        "block": "B1",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B1-207",
+        "block": "B1",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B1-306",
+        "block": "B1",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B1-401",
+        "block": "B1",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B1-402",
+        "block": "B1",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B2-214",
         "block": "B2",
-        "description": "Nov pending",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 3850.0,
         "status": "1 Month (Pending)"
       },
       {
-        "flat": "B3-224",
+        "flat": "B2-218",
+        "block": "B2",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B2-315",
+        "block": "B2",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 3850.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B3-121",
         "block": "B3",
-        "description": "Nov pending",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B3-123",
+        "block": "B3",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B3-125",
+        "block": "B3",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B3-221",
+        "block": "B3",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B3-223",
+        "block": "B3",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 4385.0,
         "status": "1 Month (Pending)"
@@ -585,23 +809,71 @@
       {
         "flat": "B3-320",
         "block": "B3",
-        "description": "Nov pending",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 4385.0,
         "status": "1 Month (Pending)"
       },
       {
-        "flat": "B4-227",
+        "flat": "B3-424",
+        "block": "B3",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B3-425",
+        "block": "B3",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B4-129",
         "block": "B4",
-        "description": "Nov pending",
+        "description": "Dec pending",
         "months_pending": 1,
         "amount_due": 4385.0,
         "status": "1 Month (Pending)"
       },
       {
-        "flat": "B5-333",
+        "flat": "B4-229",
+        "block": "B4",
+        "description": "Dec pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B5-135",
         "block": "B5",
-        "description": "July Pending",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B5-137",
+        "block": "B5",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B5-332",
+        "block": "B5",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B5-337",
+        "block": "B5",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 4385.0,
         "status": "1 Month (Pending)"
@@ -609,23 +881,55 @@
       {
         "flat": "B5-434",
         "block": "B5",
-        "description": "Nov pending",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 4385.0,
         "status": "1 Month (Pending)"
       },
       {
-        "flat": "B6-142",
-        "block": "B6",
-        "description": "Nov Pending",
+        "flat": "B5-436",
+        "block": "B5",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 4385.0,
         "status": "1 Month (Pending)"
       },
       {
-        "flat": "B6-241",
+        "flat": "B6-238",
         "block": "B6",
-        "description": "Aug Pending",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B6-240",
+        "block": "B6",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B6-339",
+        "block": "B6",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B6-441",
+        "block": "B6",
+        "description": "Dec Pending",
+        "months_pending": 1,
+        "amount_due": 4385.0,
+        "status": "1 Month (Pending)"
+      },
+      {
+        "flat": "B6-443",
+        "block": "B6",
+        "description": "Dec Pending",
         "months_pending": 1,
         "amount_due": 4385.0,
         "status": "1 Month (Pending)"
@@ -5637,6 +5941,159 @@
         "idfc_first": 4269369.9,
         "cash_in_hand": 334548.0
       }
+    },
+    {
+      "month": "Nov'26",
+      "opening_balance": 3565545.870000002,
+      "receipts_total": 4716291.18,
+      "payments_total": 2773575.58,
+      "closing_balance": 5508261.470000002,
+      "receipts": [
+        {
+          "item": "Lift project collection",
+          "amount": 1267473.0
+        },
+        {
+          "item": "Salary Advance repaid",
+          "amount": 8000.0
+        },
+        {
+          "item": "Maintenance Charges Received",
+          "amount": 984035.0
+        },
+        {
+          "item": "Late Fee Received (Main)",
+          "amount": 6200.0
+        },
+        {
+          "item": "Late Fee Received (Lift)",
+          "amount": 20000.0
+        },
+        {
+          "item": "ACT Broadband Income",
+          "amount": 25200.0
+        },
+        {
+          "item": "AdOnMo Income",
+          "amount": 7973.0
+        },
+        {
+          "item": "Bank Interest",
+          "amount": 14435.0
+        },
+        {
+          "item": "Income From Club House-Classes",
+          "amount": 9000.0
+        },
+        {
+          "item": "Scrap Sale and Vehicle Stickers",
+          "amount": 230.0
+        },
+        {
+          "item": "Sponsorships Income",
+          "amount": 14000.0
+        },
+        {
+          "item": "Tilt Cycle Income",
+          "amount": 1599.59
+        },
+        {
+          "item": "Nett Receipts (B)",
+          "amount": 2358145.59
+        }
+      ],
+      "payments": [
+        {
+          "item": "Painting Charges and Expenses",
+          "amount": 15000.0
+        },
+        {
+          "item": "Lift Project Payments",
+          "amount": 497640.0
+        },
+        {
+          "item": "STP Maintenance / Electrician Chargs",
+          "amount": 37656.0
+        },
+        {
+          "item": "Security Charges",
+          "amount": 286711.0
+        },
+        {
+          "item": "Plumber/Helper/House Keeping Charges",
+          "amount": 285662.0
+        },
+        {
+          "item": "Gardening Expenses-Contract",
+          "amount": 24334.0
+        },
+        {
+          "item": "Garbage Clearing Charges",
+          "amount": 28250.0
+        },
+        {
+          "item": "Pest Control",
+          "amount": 21384.0
+        },
+        {
+          "item": "Electricity Charges",
+          "amount": 115222.0
+        },
+        {
+          "item": "Water Softner Operating costs:",
+          "amount": 23000.0
+        },
+        {
+          "item": "Salary Advance- Manager",
+          "amount": 5000.0
+        },
+        {
+          "item": "Bank Charges",
+          "amount": 109.78999999999999
+        },
+        {
+          "item": "Festival Celebration Expenses",
+          "amount": 23855.0
+        },
+        {
+          "item": "Petrol & Conveyance",
+          "amount": 2000.0
+        },
+        {
+          "item": "Printing & Stationaries",
+          "amount": 3304.0
+        },
+        {
+          "item": "Staff Welfare",
+          "amount": 2460.0
+        },
+        {
+          "item": "Water Expenses",
+          "amount": 2000.0
+        },
+        {
+          "item": "REPAIRS & MAINTENANCE - ELECTRICAL",
+          "amount": 300.0
+        },
+        {
+          "item": "REPAIRS & MAINTENANCE - Plumbing",
+          "amount": 10900.0
+        },
+        {
+          "item": "Work Order Amount Paid (Refunded)",
+          "amount": 2000.0
+        },
+        {
+          "item": "Nett Payments (C )",
+          "amount": 1386787.79
+        }
+      ],
+      "bank_balances": {
+        "icici_current": 669824.42,
+        "icici_sb": 114804.55,
+        "idfc_first": 2348994.9,
+        "cash_in_hand": 431922.0
+      }
     }
   ],
   "matrix_rows": [
@@ -5673,7 +6130,8 @@
         "July'26": 3000.0,
         "Aug'26": 2000.0,
         "Sep'26": 5000.0,
-        "Oct'26": 3000.0
+        "Oct'26": 3000.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -5709,7 +6167,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -5745,7 +6204,8 @@
         "July'26": 1265124.0,
         "Aug'26": 1184228.0,
         "Sep'26": 1277081.0,
-        "Oct'26": 1237172.0
+        "Oct'26": 1237172.0,
+        "Nov'26": 1267473.0
       }
     },
     {
@@ -5781,7 +6241,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -5817,7 +6278,8 @@
         "July'26": 0.0,
         "Aug'26": 6000.0,
         "Sep'26": 6000.0,
-        "Oct'26": 6000.0
+        "Oct'26": 6000.0,
+        "Nov'26": 8000.0
       }
     },
     {
@@ -5853,7 +6315,8 @@
         "July'26": 1000118.0,
         "Aug'26": 988842.0,
         "Sep'26": 1201972.0,
-        "Oct'26": 1032474.0
+        "Oct'26": 1032474.0,
+        "Nov'26": 984035.0
       }
     },
     {
@@ -5889,7 +6352,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -5925,7 +6389,8 @@
         "July'26": 8700.0,
         "Aug'26": 6200.0,
         "Sep'26": 10300.0,
-        "Oct'26": 14850.0
+        "Oct'26": 14850.0,
+        "Nov'26": 6200.0
       }
     },
     {
@@ -5961,7 +6426,8 @@
         "July'26": 10000.0,
         "Aug'26": 11500.0,
         "Sep'26": 17000.0,
-        "Oct'26": 10000.0
+        "Oct'26": 10000.0,
+        "Nov'26": 20000.0
       }
     },
     {
@@ -5997,7 +6463,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 25200.0
       }
     },
     {
@@ -6033,7 +6500,8 @@
         "July'26": 7973.0,
         "Aug'26": 7973.0,
         "Sep'26": 7973.0,
-        "Oct'26": 7973.0
+        "Oct'26": 7973.0,
+        "Nov'26": 7973.0
       }
     },
     {
@@ -6069,7 +6537,8 @@
         "July'26": 13588.0,
         "Aug'26": 14258.0,
         "Sep'26": 25447.0,
-        "Oct'26": 14913.0
+        "Oct'26": 14913.0,
+        "Nov'26": 14435.0
       }
     },
     {
@@ -6105,7 +6574,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -6141,7 +6611,8 @@
         "July'26": 6300.0,
         "Aug'26": 1900.0,
         "Sep'26": 14500.0,
-        "Oct'26": 1500.0
+        "Oct'26": 1500.0,
+        "Nov'26": 9000.0
       }
     },
     {
@@ -6177,7 +6648,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -6213,7 +6685,8 @@
         "July'26": 2000.0,
         "Aug'26": 1500.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -6249,7 +6722,8 @@
         "July'26": 70.0,
         "Aug'26": 60.0,
         "Sep'26": 30.0,
-        "Oct'26": 30.0
+        "Oct'26": 30.0,
+        "Nov'26": 230.0
       }
     },
     {
@@ -6285,7 +6759,8 @@
         "July'26": 10000.0,
         "Aug'26": 12000.0,
         "Sep'26": 15000.0,
-        "Oct'26": 4000.0
+        "Oct'26": 4000.0,
+        "Nov'26": 14000.0
       }
     },
     {
@@ -6321,7 +6796,8 @@
         "July'26": 99.62,
         "Aug'26": 113.17,
         "Sep'26": 101.43,
-        "Oct'26": 72.1
+        "Oct'26": 72.1,
+        "Nov'26": 1599.59
       }
     },
     {
@@ -6357,7 +6833,8 @@
         "July'26": 2326972.62,
         "Aug'26": 2236574.17,
         "Sep'26": 2580404.43,
-        "Oct'26": 2331984.1
+        "Oct'26": 2331984.1,
+        "Nov'26": 2358145.59
       }
     },
     {
@@ -6393,7 +6870,8 @@
         "July'26": 11500.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 15000.0
       }
     },
     {
@@ -6429,7 +6907,8 @@
         "July'26": 2697000.0,
         "Aug'26": 0.0,
         "Sep'26": 250000.0,
-        "Oct'26": 3182460.0
+        "Oct'26": 3182460.0,
+        "Nov'26": 497640.0
       }
     },
     {
@@ -6465,7 +6944,8 @@
         "July'26": 37657.0,
         "Aug'26": 37657.0,
         "Sep'26": 37657.0,
-        "Oct'26": 38657.0
+        "Oct'26": 38657.0,
+        "Nov'26": 37656.0
       }
     },
     {
@@ -6501,7 +6981,8 @@
         "July'26": 296187.0,
         "Aug'26": 301430.0,
         "Sep'26": 297323.0,
-        "Oct'26": 293787.0
+        "Oct'26": 293787.0,
+        "Nov'26": 286711.0
       }
     },
     {
@@ -6537,7 +7018,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -6573,7 +7055,8 @@
         "July'26": 184422.0,
         "Aug'26": 290470.0,
         "Sep'26": 296204.0,
-        "Oct'26": 281467.0
+        "Oct'26": 281467.0,
+        "Nov'26": 285662.0
       }
     },
     {
@@ -6609,7 +7092,8 @@
         "July'26": 32342.0,
         "Aug'26": 32975.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 24334.0
       }
     },
     {
@@ -6645,7 +7129,8 @@
         "July'26": 30195.0,
         "Aug'26": 26250.0,
         "Sep'26": 26250.0,
-        "Oct'26": 26250.0
+        "Oct'26": 26250.0,
+        "Nov'26": 28250.0
       }
     },
     {
@@ -6681,7 +7166,8 @@
         "July'26": 21384.0,
         "Aug'26": 21384.0,
         "Sep'26": 21384.0,
-        "Oct'26": 21384.0
+        "Oct'26": 21384.0,
+        "Nov'26": 21384.0
       }
     },
     {
@@ -6717,7 +7203,8 @@
         "July'26": 109332.0,
         "Aug'26": 0.0,
         "Sep'26": 227210.0,
-        "Oct'26": 215298.0
+        "Oct'26": 215298.0,
+        "Nov'26": 115222.0
       }
     },
     {
@@ -6753,7 +7240,8 @@
         "July'26": 46000.0,
         "Aug'26": 23000.0,
         "Sep'26": 23000.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 23000.0
       }
     },
     {
@@ -6789,7 +7277,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -6825,7 +7314,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -6861,7 +7351,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -6897,7 +7388,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -6933,7 +7425,8 @@
         "July'26": 17500.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -6969,7 +7462,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7005,7 +7499,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7041,7 +7536,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7077,7 +7573,8 @@
         "July'26": 11500.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7113,7 +7610,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7149,7 +7647,8 @@
         "July'26": 0.0,
         "Aug'26": 8850.0,
         "Sep'26": 37036.0,
-        "Oct'26": 8150.0
+        "Oct'26": 8150.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7185,7 +7684,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7221,7 +7721,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7257,7 +7758,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 10000.0
+        "Oct'26": 10000.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7293,7 +7795,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7329,7 +7832,8 @@
         "July'26": 30000.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 5000.0
       }
     },
     {
@@ -7365,7 +7869,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7401,7 +7906,8 @@
         "July'26": 0.0,
         "Aug'26": 350.0,
         "Sep'26": 0.0,
-        "Oct'26": 46000.0
+        "Oct'26": 46000.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7437,7 +7943,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7473,7 +7980,8 @@
         "July'26": 60.89,
         "Aug'26": 109.78999999999999,
         "Sep'26": 109.78999999999999,
-        "Oct'26": 109.78999999999999
+        "Oct'26": 109.78999999999999,
+        "Nov'26": 109.78999999999999
       }
     },
     {
@@ -7509,7 +8017,8 @@
         "July'26": 19758.0,
         "Aug'26": 19758.0,
         "Sep'26": 0.0,
-        "Oct'26": 39516.0
+        "Oct'26": 39516.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7545,7 +8054,8 @@
         "July'26": 0.0,
         "Aug'26": 28139.0,
         "Sep'26": 791.0,
-        "Oct'26": 43086.0
+        "Oct'26": 43086.0,
+        "Nov'26": 23855.0
       }
     },
     {
@@ -7581,7 +8091,8 @@
         "July'26": 0.0,
         "Aug'26": 12165.0,
         "Sep'26": 2200.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7617,7 +8128,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7653,7 +8165,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7689,7 +8202,8 @@
         "July'26": 2000.0,
         "Aug'26": 2000.0,
         "Sep'26": 0.0,
-        "Oct'26": 2000.0
+        "Oct'26": 2000.0,
+        "Nov'26": 2000.0
       }
     },
     {
@@ -7725,7 +8239,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7761,7 +8276,8 @@
         "July'26": 1333.0,
         "Aug'26": 3229.0,
         "Sep'26": 1410.0,
-        "Oct'26": 509.0
+        "Oct'26": 509.0,
+        "Nov'26": 3304.0
       }
     },
     {
@@ -7797,7 +8313,8 @@
         "July'26": 5412.0,
         "Aug'26": 3682.0,
         "Sep'26": 2642.0,
-        "Oct'26": 4804.0
+        "Oct'26": 4804.0,
+        "Nov'26": 2460.0
       }
     },
     {
@@ -7833,7 +8350,8 @@
         "July'26": 219.0,
         "Aug'26": 219.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7869,7 +8387,8 @@
         "July'26": 4000.0,
         "Aug'26": 2000.0,
         "Sep'26": 2000.0,
-        "Oct'26": 2000.0
+        "Oct'26": 2000.0,
+        "Nov'26": 2000.0
       }
     },
     {
@@ -7905,7 +8424,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7941,7 +8461,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -7977,7 +8498,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8013,7 +8535,8 @@
         "July'26": 0.0,
         "Aug'26": 600.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8049,7 +8572,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8085,7 +8609,8 @@
         "July'26": 30492.0,
         "Aug'26": 14850.0,
         "Sep'26": 18100.0,
-        "Oct'26": 55000.0
+        "Oct'26": 55000.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8121,7 +8646,8 @@
         "July'26": 6500.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8157,7 +8683,8 @@
         "July'26": 49772.0,
         "Aug'26": 24268.0,
         "Sep'26": 10290.0,
-        "Oct'26": 45050.0
+        "Oct'26": 45050.0,
+        "Nov'26": 300.0
       }
     },
     {
@@ -8193,7 +8720,8 @@
         "July'26": 6700.0,
         "Aug'26": 12950.0,
         "Sep'26": 3757.0,
-        "Oct'26": 11954.0
+        "Oct'26": 11954.0,
+        "Nov'26": 10900.0
       }
     },
     {
@@ -8229,7 +8757,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 7500.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8265,7 +8794,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8301,7 +8831,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8337,7 +8868,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8373,7 +8905,8 @@
         "July'26": 0.0,
         "Aug'26": 1500.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 2000.0
       }
     },
     {
@@ -8409,7 +8942,8 @@
         "July'26": 18000.0,
         "Aug'26": 18000.0,
         "Sep'26": 18000.0,
-        "Oct'26": 18000.0
+        "Oct'26": 18000.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8445,7 +8979,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8481,7 +9016,8 @@
         "July'26": 0.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8517,7 +9053,8 @@
         "July'26": 20142.0,
         "Aug'26": 0.0,
         "Sep'26": 0.0,
-        "Oct'26": 0.0
+        "Oct'26": 0.0,
+        "Nov'26": 0.0
       }
     },
     {
@@ -8553,7 +9090,8 @@
         "July'26": 3689407.89,
         "Aug'26": 885835.79,
         "Sep'26": 1282863.79,
-        "Oct'26": 4345481.79
+        "Oct'26": 4345481.79,
+        "Nov'26": 1386787.79
       }
     },
     {
@@ -8589,7 +9127,8 @@
         "July'26": 2930764.5400000005,
         "Aug'26": 4281502.920000001,
         "Sep'26": 5579043.560000001,
-        "Oct'26": 3565545.870000002
+        "Oct'26": 3565545.870000002,
+        "Nov'26": 4536903.670000002
       }
     },
     {
@@ -8625,7 +9164,8 @@
         "July'26": 628112.09,
         "Aug'26": 760420.47,
         "Sep'26": 860321.11,
-        "Oct'26": 669824.42
+        "Oct'26": 669824.42,
+        "Nov'26": 738399.22
       }
     },
     {
@@ -8661,7 +9201,8 @@
         "July'26": 114804.55,
         "Aug'26": 114804.55,
         "Sep'26": 114804.55,
-        "Oct'26": 114804.55
+        "Oct'26": 114804.55,
+        "Nov'26": 114804.55
       }
     },
     {
@@ -8697,7 +9238,8 @@
         "July'26": 1994561.9,
         "Aug'26": 3204547.9,
         "Sep'26": 4269369.9,
-        "Oct'26": 2348994.9
+        "Oct'26": 2348994.9,
+        "Nov'26": 3153262.9
       }
     },
     {
@@ -8733,7 +9275,8 @@
         "July'26": 193286.0,
         "Aug'26": 201730.0,
         "Sep'26": 334548.0,
-        "Oct'26": 431922.0
+        "Oct'26": 431922.0,
+        "Nov'26": 530437.0
       }
     }
   ]

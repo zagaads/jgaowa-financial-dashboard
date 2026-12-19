@@ -722,8 +722,9 @@ function renderDefaultersTable() {
   const bFilter = document.getElementById('defaulter-block-filter')?.value || 'ALL';
   const sortMode = document.getElementById('defaulter-sort-select')?.value || 'most_pending';
 
-  // Count pills across all defaulters (7Mo down to 1Mo)
-  const c7 = allDefs.filter(d => (d.months_pending || 0) >= 7).length;
+  // Count pills across all defaulters (8Mo down to 1Mo)
+  const c8 = allDefs.filter(d => (d.months_pending || 0) >= 8).length;
+  const c7 = allDefs.filter(d => (d.months_pending || 0) === 7).length;
   const c6 = allDefs.filter(d => (d.months_pending || 0) === 6).length;
   const c5 = allDefs.filter(d => (d.months_pending || 0) === 5).length;
   const c4 = allDefs.filter(d => (d.months_pending || 0) === 4).length;
@@ -731,6 +732,7 @@ function renderDefaultersTable() {
   const c2 = allDefs.filter(d => (d.months_pending || 0) === 2).length;
   const c1 = allDefs.filter(d => (d.months_pending || 0) <= 1).length;
 
+  setElText('pill-count-8mo', `${c8} Flats`);
   setElText('pill-count-7mo', `${c7} Flats`);
   setElText('pill-count-6mo', `${c6} Flats`);
   setElText('pill-count-5mo', `${c5} Flats`);
@@ -774,7 +776,12 @@ function renderDefaultersTable() {
         let moColor = 'text-slate-200';
         let dotColor = 'bg-slate-500';
 
-        if (mo >= 7) {
+        if (mo >= 8) {
+          cardBg = 'bg-red-950/80 border-red-500/95 hover:border-red-300';
+          badgeBg = 'bg-red-500/40 text-red-100 border-red-500/80 font-bold';
+          moColor = 'text-red-300 font-extrabold';
+          dotColor = 'bg-red-500';
+        } else if (mo === 7) {
           cardBg = 'bg-red-950/70 border-red-500/90 hover:border-red-300';
           badgeBg = 'bg-red-500/35 text-red-100 border-red-500/70 font-bold';
           moColor = 'text-red-300 font-extrabold';
@@ -807,7 +814,7 @@ function renderDefaultersTable() {
         }
 
         // Urgency dots
-        const dotsHtml = Array.from({ length: 7 }).map((_, i) => 
+        const dotsHtml = Array.from({ length: 8 }).map((_, i) => 
           `<span class="w-1.5 h-1.5 rounded-full ${i < mo ? dotColor : 'bg-slate-800'}"></span>`
         ).join('');
 
@@ -831,7 +838,7 @@ function renderDefaultersTable() {
               <span class="text-[10px] text-slate-400 block font-sans">Pending Dues</span>
               <div class="flex items-baseline justify-between">
                 <span class="text-sm font-bold font-mono ${moColor}">${formatINR(amt)}</span>
-                <div class="flex items-center gap-0.5" title="${mo} of 7 Installments Overdue">
+                <div class="flex items-center gap-0.5" title="${mo} of 8 Installments Overdue">
                   ${dotsHtml}
                 </div>
               </div>
@@ -1601,29 +1608,29 @@ function processFinancialQuery(rawQuery) {
               <span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[10px] font-semibold">Fully Paid (0 Dues)</span>
             </div>
             <p class="text-slate-300 text-[11px] pt-1">
-              Flat <strong>${flatQueryClean}</strong> (Tower ${flatPrefix}) has no pending lift dues recorded in the defaulters roster. All 7 monthly EMIs (${fmtRs(rate)}/month) are fully up to date.
+              Flat <strong>${flatQueryClean}</strong> (Tower ${flatPrefix}) has no pending lift dues recorded in the defaulters roster. All 8 monthly EMIs (${fmtRs(rate)}/month) are fully up to date.
             </p>
           </div>
         `,
-        speech: `Flat ${flatQueryClean} in Tower ${flatPrefix} has no pending lift dues. All 7 installments are fully paid up to date.`
+        speech: `Flat ${flatQueryClean} in Tower ${flatPrefix} has no pending lift dues. All 8 installments are fully paid up to date.`
       };
     }
   }
 
-  // 2. FLATS THAT HAVE NOT PAID ANY EMI (0 EMIS PAID / ALL 7 MONTHS PENDING: MAY TO NOV)
+  // 2. FLATS THAT HAVE NOT PAID ANY EMI (0 EMIS PAID / ALL 8 MONTHS PENDING: MAY TO DEC)
   const isZeroEmiQuery = (
     q.includes('not paid any') || q.includes('never paid') || q.includes('zero emi') ||
     q.includes('0 emi') || q.includes('no emi') || q.includes('not paid emi') ||
+    q.includes('all 8 month') || q.includes('8 month') || q.includes('8 mo') ||
     q.includes('all 7 month') || q.includes('7 month') || q.includes('7 mo') ||
-    q.includes('all 6 month') || q.includes('6 month') || q.includes('6 mo') ||
     q.includes('final notice') || (q.includes('not paid') && (q.includes('any') || q.includes('flat') || q.includes('list')))
   );
 
   if (isZeroEmiQuery) {
-    const sevenMoDefs = defs.filter(d => (d.months_pending || 0) >= 7);
-    const sumSevenMo = sevenMoDefs.reduce((acc, d) => acc + (d.amount_due || 0), 0);
-    const countSevenMo = sevenMoDefs.length;
-    const flatNames = sevenMoDefs.map(d => d.flat).join(', ');
+    const eightMoDefs = defs.filter(d => (d.months_pending || 0) >= 8);
+    const sumEightMo = eightMoDefs.reduce((acc, d) => acc + (d.amount_due || 0), 0);
+    const countEightMo = eightMoDefs.length;
+    const flatNames = eightMoDefs.map(d => d.flat).join(', ');
 
     return {
       html: `
@@ -1632,29 +1639,29 @@ function processFinancialQuery(rawQuery) {
             <div class="flex items-center justify-between">
               <h5 class="font-bold text-white text-xs flex items-center gap-1.5">
                 <i data-lucide="alert-octagon" class="w-4 h-4 text-rose-400"></i>
-                Flats with 0 EMIs Paid (All 7 Months Pending: May to Nov)
+                Flats with 0 EMIs Paid (All 8 Months Pending: May to Dec)
               </h5>
-              <span class="px-2 py-0.5 rounded bg-rose-500/30 text-rose-200 text-[10px] font-bold font-mono">${countSevenMo} Flats</span>
+              <span class="px-2 py-0.5 rounded bg-rose-500/30 text-rose-200 text-[10px] font-bold font-mono">${countEightMo} Flats</span>
             </div>
             <div class="grid grid-cols-2 gap-2 mt-2 pt-2 border-t border-rose-900/60 text-[11px]">
-              <div><span class="text-slate-400">Total Unpaid Dues Sum:</span> <strong class="text-rose-300 font-mono text-xs block">${fmtRs(sumSevenMo)} (${fmtLakh(sumSevenMo)})</strong></div>
-              <div><span class="text-slate-400">Total Pending EMIs:</span> <strong class="text-white block font-mono">${countSevenMo * 7} EMIs</strong></div>
+              <div><span class="text-slate-400">Total Unpaid Dues Sum:</span> <strong class="text-rose-300 font-mono text-xs block">${fmtRs(sumEightMo)} (${fmtLakh(sumEightMo)})</strong></div>
+              <div><span class="text-slate-400">Total Pending EMIs:</span> <strong class="text-white block font-mono">${countEightMo * 8} EMIs</strong></div>
             </div>
           </div>
           <div>
             <div class="text-[10.5px] font-semibold text-slate-300 flex items-center justify-between">
-              <span>List of Flat Numbers & Amounts Due (${countSevenMo} Flats):</span>
+              <span>List of Flat Numbers & Amounts Due (${countEightMo} Flats):</span>
             </div>
-            ${renderFlatChips(sevenMoDefs)}
+            ${renderFlatChips(eightMoDefs)}
           </div>
         </div>
       `,
-      speech: `There are ${countSevenMo} flats that have not paid any EMI across all 7 months (May to November), with total unpaid dues of ${fmtLakh(sumSevenMo)}. The flats are: ${flatNames}.`
+      speech: `There are ${countEightMo} flats that have not paid any EMI across all 8 months (May to December), with total unpaid dues of ${fmtLakh(sumEightMo)}. The flats are: ${flatNames}.`
     };
   }
 
-  // 3. SPECIFIC MONTH OVERDUE TIERS (4 Mo, 3 Mo, 2 Mo, 1 Mo)
-  const monthTierMatch = q.match(/\b([1-7])\s*(?:month|mo|installment)s?\b/i);
+  // 3. SPECIFIC MONTH OVERDUE TIERS (7 Mo down to 1 Mo)
+  const monthTierMatch = q.match(/\b([1-8])\s*(?:month|mo|installment)s?\b/i);
   if (monthTierMatch && (q.includes('defaulter') || q.includes('pending') || q.includes('list') || q.includes('flat') || q.includes('who') || q.includes('how many') || q.includes('due'))) {
     const targetMo = parseInt(monthTierMatch[1]);
     const tierDefs = defs.filter(d => (d.months_pending || 0) === targetMo);
@@ -1701,7 +1708,8 @@ function processFinancialQuery(rawQuery) {
     const totDuesSum = defs.reduce((acc, d) => acc + (d.amount_due || 0), 0);
     const totPendingEmis = lift.total_pending_emis || defs.reduce((acc, d) => acc + (d.months_pending || 0), 0);
 
-    const c7 = defs.filter(d => (d.months_pending || 0) >= 7);
+    const c8 = defs.filter(d => (d.months_pending || 0) >= 8);
+    const c7 = defs.filter(d => (d.months_pending || 0) === 7);
     const c6 = defs.filter(d => (d.months_pending || 0) === 6);
     const c5 = defs.filter(d => (d.months_pending || 0) === 5);
     const c4 = defs.filter(d => (d.months_pending || 0) === 4);
@@ -1709,6 +1717,7 @@ function processFinancialQuery(rawQuery) {
     const c2 = defs.filter(d => (d.months_pending || 0) === 2);
     const c1 = defs.filter(d => (d.months_pending || 0) === 1);
 
+    const s8 = c8.reduce((a, b) => a + (b.amount_due || 0), 0);
     const s7 = c7.reduce((a, b) => a + (b.amount_due || 0), 0);
     const s6 = c6.reduce((a, b) => a + (b.amount_due || 0), 0);
     const s5 = c5.reduce((a, b) => a + (b.amount_due || 0), 0);
@@ -1732,7 +1741,11 @@ function processFinancialQuery(rawQuery) {
             </div>
             <div class="mt-2 pt-2 border-t border-slate-800 space-y-1 text-[10.5px]">
               <div class="flex justify-between items-center text-rose-300">
-                <span>🔴 7 Months (All 7 Mo):</span>
+                <span>🔴 8 Months (All 8 Mo):</span>
+                <strong class="font-mono">${c8.length} Flats &bull; ${fmtRs(s8)}</strong>
+              </div>
+              <div class="flex justify-between items-center text-rose-300">
+                <span>🔴 7 Months (Final Notice):</span>
                 <strong class="font-mono">${c7.length} Flats &bull; ${fmtRs(s7)}</strong>
               </div>
               <div class="flex justify-between items-center text-rose-300">
@@ -1762,11 +1775,11 @@ function processFinancialQuery(rawQuery) {
             </div>
           </div>
           <div class="text-[10px] text-slate-400">
-            💡 <em>Tip: Ask "List 5 month defaulters" or "Status of Tower A2" to see specific flat lists!</em>
+            💡 <em>Tip: Ask "List 6 month defaulters" or "Status of Tower A2" to see specific flat lists!</em>
           </div>
         </div>
       `,
-      speech: `The total sum of all unpaid lift dues across all ${totDefs} defaulter flats is ${fmtLakh(totDuesSum)} representing ${totPendingEmis} pending EMIs. This includes ${c7.length} flats on 7-month final notice owing ${fmtLakh(s7)}.`
+      speech: `The total sum of all unpaid lift dues across all ${totDefs} defaulter flats is ${fmtLakh(totDuesSum)} representing ${totPendingEmis} pending EMIs. This includes ${c8.length} flats on 8-month final notice owing ${fmtLakh(s8)}.`
     };
   }
 
@@ -1879,14 +1892,14 @@ function processFinancialQuery(rawQuery) {
 
   // 7. LIFT MODERNIZATION PROJECT TOTALS
   if (q.includes('lift') || q.includes('modernization') || q.includes('elevator')) {
-    const totColl = lift.total_collected || 8547865;
-    const totTarget = lift.total_target_amount || 10298260;
-    const unspent = lift.unspent_balance || 4786965;
-    const vendorExp = lift.vendor_expenses || 3760900;
+    const totColl = lift.total_collected || 11179463;
+    const totTarget = lift.total_target_amount || 11769440;
+    const unspent = lift.unspent_balance || 3952423;
+    const vendorExp = lift.vendor_expenses || 7227040;
     const pctColl = ((totColl / totTarget) * 100).toFixed(1);
-    const totEMIs = lift.total_demand_emis || 2492;
-    const paidEMIs = lift.total_paid_emis || 2344;
-    const pendingEMIs = lift.total_pending_emis || 148;
+    const totEMIs = lift.total_demand_emis || 2848;
+    const paidEMIs = lift.total_paid_emis || 2642;
+    const pendingEMIs = lift.total_pending_emis || 206;
     const pctEMIs = lift.overall_emi_pct || ((paidEMIs / totEMIs) * 100).toFixed(1);
 
     return {
